@@ -5,6 +5,7 @@
 [![NestJS](https://img.shields.io/badge/NestJS-11.0-E0234E.svg)](https://nestjs.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-black.svg)](https://nextjs.org/)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.26-363636.svg)](https://soliditylang.org/)
+[![Tests](https://img.shields.io/badge/Tests-158%20Backend%20%7C%2095%20Contracts%20Passing-00D6B4.svg)](https://github.com/MirEashanZaman/pharma-trace)
 [![Standards](https://img.shields.io/badge/GS1-EPCIS%202.0%20%2F%20DataMatrix-blue.svg)](https://www.gs1.org)
 
 PharmaTrace is an enterprise-grade pharmaceutical provenance, serialization, and cold-chain monitoring platform. It combines an event-sourced NestJS backend with EVM smart contracts and a Next.js web application, enabling every medicine carton to be tracked from factory synthesis to patient administration.
@@ -24,6 +25,9 @@ PharmaTrace is an enterprise-grade pharmaceutical provenance, serialization, and
 - **Prevent counterfeits** with ERC-721 physical-digital twins burned upon patient prescription dispensing.
 - **Audit actions** through an immutable SHA-256 hash-chained audit trail complying with 21 CFR Part 11 principles.
 - **Public verification** enabling any consumer or patient to instantly verify batch authenticity, recall alerts, and active ingredients.
+- **Install anywhere as PWA** with full offline verification capability, camera barcode scanning, and standalone native desktop/mobile window experience.
+- **Harden supply chain access** with rate-limiting, Redis-backed brute-force lockout, multi-factor OTP verification, and EIP-191 Web3 signatures.
+- **Decentralized cloud documentation** integrating IPFS and Filecoin for tamper-proof packaging of electronic Product Information (ePI) and Certificate of Analysis (CoA) records.
 
 ---
 
@@ -161,10 +165,13 @@ npm run dev -- -p 3001
 cd pharma-trace-backend
 npm run compile:contract
 
-# Execute backend unit and integration test suite (155 tests passing)
+# Execute smart contract test suite (95 tests passing)
+npm run test:contracts
+
+# Execute backend unit and integration test suite (158 tests passing)
 npm run test
 
-# Verify Next.js production compilation
+# Verify Next.js production compilation (27 routes generated)
 cd ../pharma-trace-frontend
 npm run build
 ```
