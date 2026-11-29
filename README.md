@@ -12,6 +12,7 @@ PharmaTrace is an enterprise-grade pharmaceutical provenance, serialization, and
 
 > **Project status:** This is a demonstration and testnet implementation designed for portfolio and evaluation review. See [Regulatory Alignment](#regulatory-alignment).
 
+**Live Application:** [https://pharmatrace-system.vercel.app](https://pharmatrace-system.vercel.app) · **Public Verification:** [https://pharmatrace-system.vercel.app/verify](https://pharmatrace-system.vercel.app/verify)  
 **Quick links:** [Demo Guide](DEMO_GUIDE.md) · [Getting Started](#getting-started) · [Architecture](#architecture) · [Roles](#roles)
 
 ---
@@ -150,7 +151,9 @@ npm run dev -- -p 3001
 
 | Service | Address |
 | :--- | :--- |
-| Web Application Portal | http://localhost:3001 |
+| Live Deployed Portal | https://pharmatrace-system.vercel.app |
+| Public Verification Portal | https://pharmatrace-system.vercel.app/verify |
+| Local Web Application | http://localhost:3001 |
 | REST API Gateway | http://localhost:3500 |
 | Swagger OpenAPI Portal | http://localhost:3500/api/docs |
 | Container Liveness Probe | http://localhost:3500/health/live |
