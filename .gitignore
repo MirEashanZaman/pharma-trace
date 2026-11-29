@@ -40,12 +40,21 @@ service-account*.json
 .settings/
 *.sublime-workspace
 *.sw?
-.pio/
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+.claude/
+.cursor/
+.windsurf/
+
+# Embedded & Hardware
+.pio/
+**/.pio/
+**/.pioenvs/
+**/.piolibdeps/
+*.ipch
 
 # dotenv environment variable files
 .env
@@ -104,13 +113,16 @@ docker-compose.override.yml
 test-results/
 playwright-report/
 blob-report/
-**/.pio/
 
-# Python cache
+# Python cache & virtual environments
 __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+venv/
+.venv/
+env/
+ENV/
 
 # AI Agent & Skills
 .agent/
